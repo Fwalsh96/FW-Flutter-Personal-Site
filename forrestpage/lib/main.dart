@@ -51,7 +51,9 @@ class _MyHomePageState extends State<MyHomePage> {
         centerTitle: true,
         elevation: 0,
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: ForrestHeader(),
+        title: Center(
+          child: ForrestHeader(),
+        )
       ),
       
     body: Center(
