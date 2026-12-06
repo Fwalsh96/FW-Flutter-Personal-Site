@@ -9,7 +9,7 @@ class AppTextStyles {
   static TextStyle getMainHeaderText(double fontSize) {
     return TextStyle(
       fontSize: fontSize,
-      color: Colors.amber,
+      color: Colors.black,
       fontWeight: FontWeight.w900,
       letterSpacing: -1,
     );
@@ -18,12 +18,31 @@ class AppTextStyles {
   static TextStyle getMainSubHeaderText(double fontSize) {
     return TextStyle(
       fontSize: fontSize,
-      color: Colors.amber,
+      color: Colors.grey,
       fontWeight: FontWeight.w900,
       letterSpacing: -1,
     );
   }
 
+  // Body Header Text
+  static TextStyle getBodyHeaderText(double fontSize) {
+    return TextStyle(
+      fontSize: fontSize,
+      color: Colors.green,
+      fontWeight: FontWeight.w900,
+      letterSpacing: -1,
+    );
+  }
+
+  // Body Sub Header Text
+  static TextStyle getBodySubHeaderText(double fontSize) {
+    return TextStyle(
+      fontSize: fontSize,
+      color: Colors.red,
+      fontWeight: FontWeight.w900,
+      letterSpacing: -1,
+    );
+  }
 }
 
 class ButtonStyles{

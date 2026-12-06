@@ -33,25 +33,21 @@ class ForrestHeader extends StatelessWidget{
                 ),
                 // Titles
                 Row(
-                    children: [
-                      Text(
-                        "Software Engineer ",
-                        style: AppTextStyles.getMainSubHeaderText(fontSize)
-                      ),
-                      Text(
-                        " Artist ",
-                        style: AppTextStyles.getMainSubHeaderText(fontSize)
-                      ),
-                      Text(
-                        " Game Developer ",
-                        style: AppTextStyles.getMainSubHeaderText(fontSize)
-                      ),
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text(
+                      "Software Engineer ",
+                      style: AppTextStyles.getMainSubHeaderText(fontSize)
+                    ),
+                    Text(
+                      " Artist ",
+                      style: AppTextStyles.getMainSubHeaderText(fontSize)
+                    ),
                   ],
                 ),
                 NavigationPanel.getNavButtons(buttonFontSize)
-
-          ],
-        );
+              ],
+            );
       }
     );
   }
