@@ -33,3 +33,12 @@ class ButtonStyles{
     );
   }
 }
+
+class SectionHeading {
+  static Text createSectionHeading(String text) {
+    return Text(
+      text,
+
+    );
+  }
+}

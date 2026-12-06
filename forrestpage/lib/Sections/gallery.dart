@@ -1,0 +1,47 @@
+import 'package:flutter/material.dart';
+
+
+class Gallery extends StatelessWidget {
+
+  const Gallery({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        
+        // Check the screen size
+        final isMobile = constraints.maxWidth < 750;
+
+
+        return Container(
+          // Make the section expand to the available width.
+          width: double.infinity,
+
+          // Add spacing around the contents.
+          // Mobile gets smaller horizontal padding to preserve screen space.
+          padding: EdgeInsets.symmetric(
+            horizontal: isMobile ? 24 : 80,
+            vertical: 70,
+          ),
+
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Flex(
+                direction: isMobile
+                  ? Axis.vertical
+                  : Axis.horizontal,
+                children: [
+                  Expanded(
+                    child: Text("Lorem Ipusm")
+                  )
+                ],
+              )
+            ],
+          ),
+        );
+      }
+    );
+  }
+}
