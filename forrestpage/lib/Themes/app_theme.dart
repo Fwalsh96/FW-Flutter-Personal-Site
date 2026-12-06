@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
 
+class AppColors {
+  static const background = Color(0xFF10101A);
+}
+
 class AppTextStyles {
 
   static TextStyle getMainHeaderText(double fontSize) {
@@ -20,4 +24,12 @@ class AppTextStyles {
     );
   }
 
+}
+
+class ButtonStyles{
+  static ButtonStyle getNavButtonStyle(double fontSize) {
+    return TextButton.styleFrom(
+      foregroundColor: AppColors.background,
+    );
+  }
 }

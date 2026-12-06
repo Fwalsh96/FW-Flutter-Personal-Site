@@ -48,7 +48,7 @@ class ForrestHeader extends StatelessWidget{
                       ),
                   ],
                 ),
-                NavigationPanel()
+                NavigationPanel.getNavButtons(buttonFontSize)
 
           ],
         );
