@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-
-
+import 'package:forrestpage/Themes/app_theme.dart';
+import 'package:forrestpage/Cards/info_cards.dart';
+import 'package:forrestpage/Sections/reusable_dividers.dart';
 class ProfessionalInfo extends StatelessWidget {
 
   const ProfessionalInfo({super.key});
@@ -9,7 +10,17 @@ class ProfessionalInfo extends StatelessWidget {
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
-        
+        // Handle Various Screen Sizes
+        double width = constraints.maxWidth;
+        double fontSize;
+
+        // Calculate font size based on screen width.
+        if (width < 400) {
+          fontSize = 40;
+        } else {
+          fontSize = 45;
+        }
+
         // Check the screen size
         final isMobile = constraints.maxWidth < 750;
 
@@ -28,14 +39,22 @@ class ProfessionalInfo extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              // Heading
+              Text(
+                "Professional Info", style: AppTextStyles.getBodyHeaderText(fontSize),
+              ),
               Flex(
                 direction: isMobile
                   ? Axis.vertical
                   : Axis.horizontal,
                 children: [
-                  Expanded(
-                    child: Text("Lorem Ipusm")
-                  )
+                  InfoCard(),
+                  BrackBoxes.generateBoxByHeight(300),
+                  InfoCard(),
+                  BrackBoxes.generateBoxByHeight(40),
+                  InfoCard(),
+                  BrackBoxes.generateBoxByHeight(40),
+                  InfoCard(),
                 ],
               )
             ],

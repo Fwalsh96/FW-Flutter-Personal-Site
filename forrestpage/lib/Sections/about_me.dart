@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:forrestpage/Sections/reusable_dividers.dart';
 import 'package:forrestpage/Themes/app_theme.dart';
 
 class AboutMe extends StatelessWidget {
@@ -41,7 +42,7 @@ class AboutMe extends StatelessWidget {
               Text("About Me", style: AppTextStyles.getBodyHeaderText(fontSize),),
 
               // Spacer box
-              const SizedBox(height: 40,),
+              BrackBoxes.generateBoxByHeight(40),
 
               // Main Content
               Flex(

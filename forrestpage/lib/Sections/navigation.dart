@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
-import 'package:forrestpage/Sections/header.dart';
 import 'package:forrestpage/Themes/app_theme.dart';
 
 class NavigationPanel {
