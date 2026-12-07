@@ -79,11 +79,9 @@ class AboutMe extends StatelessWidget {
 
                         // Actual Image Goes here.
                         child: const Center(
-                          child: Icon(
-                            Icons.image_outlined,
-                            size: 100,
-                            color: Colors.red,          
-                          ),
+                          child: Image(
+                            image: AssetImage('assets/Images/aboutMePic.jpg')
+                          ), 
                         ),
                       )
                     )
